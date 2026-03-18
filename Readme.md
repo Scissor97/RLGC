@@ -21,7 +21,7 @@ Implementation of our submited paper
 
  Directories and files included in the implementation:
 
- 'models' - The well-trained RLGC models. 
+ 'models' - The well-trained RLGC models. Download it from here: https://pan.baidu.com/s/1BUgdJ4u4CgOKCbmiTB6KGA?pwd=1024
 
  'samples' - 14 samples images from our testing set, which can be used to run a sample test of RLGC with its well-trained models.
  
